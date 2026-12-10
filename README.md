@@ -1,9 +1,9 @@
-# sentiment
+# Bad Company: Why ‘Cause’ Prefers Negative Effects
 
 This project investigates the sentiment profile of causal words; in particular, why *cause* prefers
 negative-sentiment effects.
 
-Code for a corpus study of the sentiment of the effects that causal expressions introduce, by Dean McHugh (University of Edinburgh).
+Code for a corpus study of the sentiment of the effects that causal expressions introduce.
 
 Glass (2023) found that the verb *cause* favours negative-sentiment complements (*cause problems*, *cause damage*).
 This study tests one implication across 78 causal expressions and 2 correlational ones: if *cause*'s negativity came
