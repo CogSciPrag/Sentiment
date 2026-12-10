@@ -1,0 +1,102 @@
+item	group	cause_method	because_method
+cause	1 Cause-type causatives	cause method: REFERENCE	—
+make	1 Cause-type causatives	cause method (her code unchanged): tested	—
+force	1 Cause-type causatives	cause method (her code unchanged): tested	—
+compel	1 Cause-type causatives	cause method: removed by her frequency filter (0.82 per million < 2)	—
+get	1 Cause-type causatives	cause method (her code unchanged): tested	—
+induce	1 Cause-type causatives	cause method (her code unchanged): tested	—
+render	1 Cause-type causatives	cause method (her code unchanged): tested	—
+bring about	1 Cause-type causatives	LABELLED ADAPTATION of the cause method: tested	—
+give rise to	1 Cause-type causatives	LABELLED ADAPTATION of the cause method: only 17 scored rows (< 30)	—
+trigger	1 Cause-type causatives	cause method (her code unchanged): tested	—
+spark	1 Cause-type causatives	cause method (her code unchanged): tested	—
+provoke	1 Cause-type causatives	cause method: removed by her frequency filter (1.47 per million < 2)	—
+prompt	1 Cause-type causatives	cause method (her code unchanged): tested	—
+lead to	2 Leads-to / results-in	LABELLED ADAPTATION of the cause method: tested	—
+result in	2 Leads-to / results-in	LABELLED ADAPTATION of the cause method: tested	—
+contribute to	2 Leads-to / results-in	LABELLED ADAPTATION of the cause method: tested	—
+produce	2 Leads-to / results-in	cause method (her code unchanged): tested	—
+generate	2 Leads-to / results-in	cause method (her code unchanged): tested	—
+create	2 Leads-to / results-in	cause method (her code unchanged): tested	—
+yield	2 Leads-to / results-in	cause method (her code unchanged): tested	—
+ensure	3 Ensuring (sufficiency for an outcome)	cause method (her code unchanged): tested	—
+guarantee	3 Ensuring (sufficiency for an outcome)	cause method (her code unchanged): tested	—
+secure	3 Ensuring (sufficiency for an outcome)	cause method (her code unchanged): tested	—
+make sure	3 Ensuring (sufficiency for an outcome)	LABELLED ADAPTATION of the cause method: tested	—
+sufficient for	4 Sufficiency adjectives	not studiable: not a verb (adjective / noun / correlational expression)	—
+enough for	4 Sufficiency adjectives	not studiable: not a verb (adjective / noun / correlational expression)	—
+require	5 Necessity / requirement	cause method (her code unchanged): tested	—
+necessitate	5 Necessity / requirement	cause method: removed by her frequency filter (0.58 per million < 2)	—
+demand	5 Necessity / requirement	cause method (her code unchanged): tested	—
+necessary for	5 Necessity / requirement	not studiable: not a verb (adjective / noun / correlational expression)	—
+required for	5 Necessity / requirement	not studiable: not a verb (adjective / noun / correlational expression)	—
+depend on	5 Necessity / requirement	LABELLED ADAPTATION of the cause method: tested	—
+enable	6 Enabling / permitting / helping	cause method (her code unchanged): tested	—
+allow	6 Enabling / permitting / helping	cause method (her code unchanged): tested	—
+permit	6 Enabling / permitting / helping	cause method (her code unchanged): tested	—
+let	6 Enabling / permitting / helping	cause method (her code unchanged): tested	—
+help	6 Enabling / permitting / helping	cause method (her code unchanged): tested	—
+assist	6 Enabling / permitting / helping	cause method (her code unchanged): tested	—
+facilitate	6 Enabling / permitting / helping	cause method: removed by her frequency filter (1.63 per million < 2)	—
+foster	6 Enabling / permitting / helping	cause method (her code unchanged): tested	—
+promote	6 Enabling / permitting / helping	cause method (her code unchanged): tested	—
+make a difference to	6 Enabling / permitting / helping	LABELLED ADAPTATION of the cause method: tested	—
+encourage	7 Persuasion / motivation	cause method (her code unchanged): tested; object is the person/causee or the cause, not the effect	—
+convince	7 Persuasion / motivation	cause method (her code unchanged): tested; object is the person/causee or the cause, not the effect	—
+inspire	7 Persuasion / motivation	cause method (her code unchanged): tested; object is the person/causee or the cause, not the effect	—
+motivate	7 Persuasion / motivation	cause method (her code unchanged): tested; object is the person/causee or the cause, not the effect	—
+persuade	7 Persuasion / motivation	cause method: removed by her frequency filter (1.79 per million < 2)	—
+oblige	7 Persuasion / motivation	cause method: removed by her frequency filter (0.41 per million < 2)	—
+stimulate	7 Persuasion / motivation	cause method: removed by her frequency filter (1.96 per million < 2)	—
+tempt	7 Persuasion / motivation	cause method: removed by her frequency filter (0.84 per million < 2)	—
+intend	7 Persuasion / motivation	cause method (her code unchanged): tested; object is the person/causee or the cause, not the effect	—
+prevent	8 Prevention †	cause method (her code unchanged): tested	—
+stop	8 Prevention †	cause method (her code unchanged): tested	—
+block	8 Prevention †	cause method (her code unchanged): tested	—
+hinder	8 Prevention †	cause method: removed by her frequency filter (1.58 per million < 2)	—
+inhibit	8 Prevention †	cause method: removed by her frequency filter (0.59 per million < 2)	—
+discourage	8 Prevention †	cause method (her code unchanged): tested; object is the person/causee or the cause, not the effect	—
+save	8 Prevention †	cause method (her code unchanged): tested; object is the person/causee or the cause, not the effect	—
+protect	8 Prevention †	cause method (her code unchanged): tested; object is the person/causee or the cause, not the effect	—
+restrain	8 Prevention †	cause method: removed by her frequency filter (1.49 per million < 2)	—
+deter	8 Prevention †	cause method (her code unchanged): tested; object is the person/causee or the cause, not the effect	—
+result from	9 Effect on the left / connectives ←	LABELLED ADAPTATION of the cause method: tested	—
+stem from	9 Effect on the left / connectives ←	LABELLED ADAPTATION of the cause method: tested	—
+arise from	9 Effect on the left / connectives ←	LABELLED ADAPTATION of the cause method: tested	—
+because of	9 Effect on the left / connectives ←	—	because method (her code unchanged): tested
+due to	9 Effect on the left / connectives ←	—	not studiable: spaCy does not tag it SCONJ
+thanks to	9 Effect on the left / connectives ←	—	not studiable: spaCy does not tag it SCONJ
+owing to	9 Effect on the left / connectives ←	—	not studiable: spaCy does not tag it SCONJ
+as a result (of)	9 Effect on the left / connectives ←	—	not studiable: spaCy does not tag it SCONJ
+because (clause)	9 Effect on the left / connectives ←	—	because method: REFERENCE part
+blame	10 Attribution / influence	cause method (her code unchanged): tested; object is the person/causee or the cause, not the effect	—
+credit	10 Attribution / influence	cause method (her code unchanged): tested; object is the person/causee or the cause, not the effect	—
+account for	10 Attribution / influence	LABELLED ADAPTATION of the cause method: tested	—
+affect	10 Attribution / influence	cause method (her code unchanged): tested	—
+influence	10 Attribution / influence	cause method (her code unchanged): tested	—
+manage to	11 Implicatives	not studiable: always two verbs (her get_verb keeps one-verb clauses only)	—
+fail to	11 Implicatives	not studiable: always two verbs (her get_verb keeps one-verb clauses only)	—
+succeed in	11 Implicatives	LABELLED ADAPTATION of the cause method: tested	—
+associated with	12 Correlation (non-causal comparison) ≈	not studiable: not a verb (adjective / noun / correlational expression)	—
+correlated with	12 Correlation (non-causal comparison) ≈	not studiable: not a verb (adjective / noun / correlational expression)	—
+so	13 Result connectives (new)	—	because method possible (spaCy SCONJ) but LEFT OUT (5 Nov 2026: senses too controversial to separate)
+therefore	13 Result connectives (new)	—	not studiable: spaCy does not tag it SCONJ
+thus	13 Result connectives (new)	—	not studiable: spaCy does not tag it SCONJ
+hence	13 Result connectives (new)	—	not studiable: spaCy does not tag it SCONJ
+consequently	13 Result connectives (new)	—	not studiable: spaCy does not tag it SCONJ
+as a consequence (of)	13 Result connectives (new)	—	not studiable: spaCy does not tag it SCONJ
+since	14 Reason connectives (new)	—	because method possible (spaCy SCONJ) but LEFT OUT (5 Nov 2026: senses too controversial to separate)
+as	14 Reason connectives (new)	—	because method possible (spaCy SCONJ) but LEFT OUT (5 Nov 2026: senses too controversial to separate)
+for	14 Reason connectives (new)	—	because method possible (spaCy SCONJ) but LEFT OUT (5 Nov 2026: senses too controversial to separate)
+given that	14 Reason connectives (new)	—	not studiable: her code labels it 'that' (only 4 rows recoverable)
+on account of	14 Reason connectives (new)	—	not studiable: spaCy does not tag it SCONJ
+explain	15 Explanation (new)	cause method (her code unchanged): tested	—
+reason	15 Explanation (new)	not studiable: not a verb (adjective / noun / correlational expression)	—
+why	15 Explanation (new)	—	because method (her code unchanged): tested
+the cause of	15 Explanation (new)	not studiable: not a verb (adjective / noun / correlational expression)	—
+in order to	16 Purpose (new)	—	not studiable: spaCy does not tag it SCONJ
+in light of	14 Reason connectives (new)	—	not studiable: spaCy does not tag it SCONJ
+the effect of X on Y	15 Explanation (new)	not studiable: not a verb (adjective / noun / correlational expression)	—
+result of	9 Effect on the left / connectives ←	not studiable: not a verb (adjective / noun / correlational expression)	—
+consequence of	9 Effect on the left / connectives ←	not studiable: not a verb (adjective / noun / correlational expression)	—
+responsible for	10 Attribution / influence	not studiable: not a verb (adjective / noun / correlational expression)	—
