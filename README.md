@@ -1,4 +1,4 @@
-# Bad Company: Why ‘Cause’ Prefers Negative Effects
+# Cause and Sentiment
 
 This project investigates the sentiment profile of causal words; in particular, why *cause* prefers
 negative-sentiment effects.
