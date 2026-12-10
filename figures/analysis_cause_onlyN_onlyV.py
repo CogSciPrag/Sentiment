@@ -29,7 +29,7 @@ GROUPS = {"cause/because": ["cause", "because (clause)"],
           "not sufficiency": ["contribute to", "permit", "let", "allow", "influence", "enable", "encourage", "necessary for", "make a difference to"]}
 ITEMS = [i for g in GROUPS.values() for i in g]; OTHERS = [i for i in ITEMS if i != "cause"]; EIGHTEEN = OTHERS[1:]
 CORPORA = ["ententen21", "bnc", "reddit", "coca"]; B = 10000
-import sys
+import sys, itertools
 ALL = len(sys.argv) > 1 and sys.argv[1] == "all"   # "all": no corpus left out however few lines (11 Nov 2026, Dean); default: < 30 left out
 MIN_N = 1 if ALL else 30
 rng = np.random.default_rng(20261111)
@@ -73,6 +73,14 @@ for M, name in [("N", "ONLY NOUNS SCORED (measure N)"), ("V", "ONLY VERBS SCORED
         if gname == "cause/because": continue
         s = m[its].values; t, df, p, _ = crawford_howell(xc, s)
         say(f"   cause vs the {gname} group ({len(its)}): mean {s.mean():.3f}; Crawford-Howell t({df}) = {t:.2f}, p = {p:.1e}")
+
+    # sufficiency-entailing vs not (item level, as in analysis_sufficiency_groups.py): Welch's t and the exact permutation test
+    # over all C(18, 9) = 48,620 splits of the 18 expressions into two groups of 9
+    suf, nos = m[GROUPS["sufficiency"]].values, m[GROUPS["not sufficiency"]].values; v18 = np.concatenate([suf, nos]); obs = suf.mean() - nos.mean()
+    null = np.array([v18[list(c)].mean() - np.delete(v18, list(c)).mean() for c in itertools.combinations(range(18), 9)])
+    w = stats.ttest_ind(suf, nos, equal_var=False)
+    say(f"   sufficiency-entailing vs not: {suf.mean():.3f} vs {nos.mean():.3f}, difference {obs:+.3f}; Welch t({w.df:.1f}) = {w.statistic:.2f}, p = {w.pvalue:.3f}; "
+        f"exact permutation p = {np.mean(np.abs(null) >= abs(obs) - 1e-12):.3f}")
 
     # 2. per corpus
     say("\n2. PER CORPUS (every expression with any lines in that corpus)")
