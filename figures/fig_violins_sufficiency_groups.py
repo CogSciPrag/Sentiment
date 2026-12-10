@@ -5,7 +5,7 @@ One violin per expression instead of one bar: the distribution of the line score
 the same 'mean of the four corpora's means' as the bar was). Black dash = that mean; one marker per corpus at the corpus's own mean
 (filled = significantly different from that corpus's baseline of all other verbs, Welch t-test, Holm; hollow = not); dashed lines = baselines.
 Input: data/results/lines_<scoring>.pkl and pvalues_all.tsv. Output: data/figures/fig_violins_sufficiency_groups_<scoring>.png/.pdf + .tsv
-Usage: python figures/fig_violins_sufficiency_groups.py [scoring]
+Usage: python figures/fig_violins_sufficiency_groups.py [scoring] [nolabels]
 """
 import sys
 import numpy as np, pandas as pd, matplotlib
@@ -18,9 +18,10 @@ from causesent.targets import DISPLAY
 from causesent.palette import bounds, band_colour_fn
 
 sc = sys.argv[1] if len(sys.argv) > 1 else "raw"
+NOLABELS = "nolabels" in sys.argv[2:]   # optional: no group labels (7 Dec 2026, Dean)
 LABEL_FS, LEGEND_FS, ROT = 20, 15, 30   # word labels much bigger, tilted so they do not collide; legend larger (10 Nov 2026, Dean)
 GROUP_FS = 17                              # group labels larger; no label over cause/because (10 Nov 2026, Dean)
-config.ensure_dirs(); out = str(config.FIGURES / f"fig_violins_sufficiency_groups_{sc}.png")
+config.ensure_dirs(); out = str(config.FIGURES / f"fig_violins_sufficiency_groups_{sc}{'_nolabels' if NOLABELS else ''}.png")
 INK, MUTED, GRID = "#0b0b0b", "#52514e", "#e6e5e0"
 LO, HI = bounds(sc); col = band_colour_fn(LO, HI)
 LABEL = {"raw": "raw scores", "band": "neutral band (4–6) removed", "adj": "adjectives and noun compounds averaged into the noun", "war": "Warriner et al. (2013) valence norms"}
@@ -71,7 +72,7 @@ ax.axhline(5, color=MUTED, lw=0.7, ls=":", zorder=0)
 BREAK = {"sufficient for": "sufficient\nfor", "enough for": "enough\nfor", "contribute to": "contribute\nto", "necessary for": "necessary\nfor", "make a difference to": "make a\ndifference\nto"}   # hand-set line breaks (no mid-word splits)
 ax.set_xticks(x); ax.set_xticklabels([lab(i) for i in items], fontsize=LABEL_FS, fontstyle="italic", rotation=ROT, ha="right", rotation_mode="anchor")   # one line each now they are tilted
 for gname, (a, b) in gx.items():
-    if gname == "Cause and because": continue
+    if gname == "Cause and because" or NOLABELS: continue   # nolabels: group labels and their rules dropped, dotted dividers kept
     ax.plot([a - 0.4, b + 0.4], [9.25, 9.25], color=MUTED, lw=1.0)          # group labels above the violins (4 Nov 2026, Dean)
     ax.text((a + b) / 2, 9.35, gname, ha="center", va="bottom", fontsize=GROUP_FS, color=INK, fontweight="normal")
 _g = list(gx.values())
