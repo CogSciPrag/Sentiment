@@ -1,0 +1,12 @@
+Glass's first 10 million words (first 632,401 sentences of >= 5 words; 312,629 comments), her get_sconj code, her non-ASCII filter.
+{"sentences": 632401, "rows": 152785, "because": 19952, "because_of": 2362}
+main_clause_hedon: because 5.70 (n=11306) vs others 5.89 (n=64789), t=-15.55, p=1.6e-54        [her paper: 5.70 vs 5.89, p < .001]
+subor_clause_hedon: because 5.81 (n=11533) vs others 5.98 (n=67632), t=-14.75, p=3e-49         [her paper: 5.81 vs 5.97, p < .001]
+pobj_hedon (lexicon lookup): because 5.35 (n=1890) vs others 5.59 (n=2735), t=-6.75, p=1.5e-11
+pobj_hedon (emulating her defaultdict): because 4.53 (n=2231) vs others 4.48 (n=3411), t=0.76, p=0.45   [her paper: 4.55 vs 4.49, n.s.]
+pobj zeros under the defaultdict: 341 of 2231 because; 676 of 3411 others
+examples of zeroed because-of objects: 1 (6), incompetence (5), stigma (4), allergy (4), upbringing (4), inability (4), circumstance (4), ethic (3), nostalgia (3), stereotype (3)
+Note: her notebook's hedon_dict is a defaultdict(float); get_hedon_sent() looks up every token with hedon_dict[token],
+which adds unknown words with value 0.0; get_hedon_word() then finds them ('word in hedon_dict.keys()') and returns 0.0
+instead of NaN. Emulated here by giving 0.0 to a pobj lemma that is not in the lexicon but has appeared (lower-cased) in a
+sentence processed up to that point. t-tests: Student's t (her rp.ttest default); p from the normal tail (df > 4,000).

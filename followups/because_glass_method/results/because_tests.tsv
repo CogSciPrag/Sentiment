@@ -1,0 +1,17 @@
+target	measure	baseline	n_a	mean_a	sd_a	n_b	mean_b	sd_b	diff	t_student	p_student	p_welch	cohens_d	pct_below5_a	pct_below5_b
+because (all, as in her paper)	main clause (effect)	all other conjunctions (her baseline)	146991	5.67451	1.32024	904060	5.84452	1.2098	-0.170012	-49.3148	0	0	-0.13869	25.4363	20.2681
+because (all, as in her paper)	main clause (effect)	other conjunctions, colloquial 'cause/cuz/cos removed	146991	5.67451	1.32024	899915	5.84524	1.20893	-0.17073	-49.5341	0	0	-0.139352	25.4363	20.245
+because (all, as in her paper)	subordinate clause / PP (cause)	all other conjunctions (her baseline)	152496	5.75941	1.24082	949756	5.94023	1.09777	-0.180818	-58.5924	0	0	-0.161639	22.5901	16.455
+because (all, as in her paper)	subordinate clause / PP (cause)	other conjunctions, colloquial 'cause/cuz/cos removed	152496	5.75941	1.24082	945273	5.94103	1.09674	-0.181623	-58.8755	0	0	-0.162473	22.5901	16.422
+because (all, as in her paper)	object of 'because of' (cause)	all other conjunctions (her baseline)	23713	5.2697	1.24011	35894	5.57489	1.15253	-0.30519	-30.6942	2.73236e-205	5.36004e-199	-0.256862	26.7195	20.4937
+because (all, as in her paper)	object of 'because of' (cause)	other conjunctions, colloquial 'cause/cuz/cos removed	23713	5.2697	1.24011	35834	5.57567	1.15171	-0.305967	-30.7736	2.4743e-206	5.65044e-200	-0.257613	26.7195	20.461
+because (clause)	main clause (effect)	all other conjunctions (her baseline)	123548	5.69107	1.31337	904060	5.84452	1.2098	-0.153457	-41.3776	0	0	-0.125505	24.9611	20.2681
+because (clause)	main clause (effect)	other conjunctions, colloquial 'cause/cuz/cos removed	123548	5.69107	1.31337	899915	5.84524	1.20893	-0.154175	-41.5834	0	0	-0.126165	24.9611	20.245
+because (clause)	subordinate clause / PP (cause)	all other conjunctions (her baseline)	135480	5.78681	1.19895	949756	5.94023	1.09777	-0.153417	-47.5531	0	0	-0.138101	21.632	16.455
+because (clause)	subordinate clause / PP (cause)	other conjunctions, colloquial 'cause/cuz/cos removed	135480	5.78681	1.19895	945273	5.94103	1.09674	-0.154223	-47.8246	0	0	-0.138931	21.632	16.422
+because of	main clause (effect)	all other conjunctions (her baseline)	23443	5.58727	1.35254	904060	5.84452	1.2098	-0.257258	-32.0432	3.62668e-225	1.07026e-179	-0.211977	27.9401	20.2681
+because of	main clause (effect)	other conjunctions, colloquial 'cause/cuz/cos removed	23443	5.58727	1.35254	899915	5.84524	1.20893	-0.257976	-32.1526	1.08667e-226	1.15963e-180	-0.212713	27.9401	20.245
+because of	subordinate clause / PP (cause)	all other conjunctions (her baseline)	17016	5.54125	1.5164	949756	5.94023	1.09777	-0.398979	-46.6195	0	1.37345e-247	-0.360574	30.2186	16.455
+because of	subordinate clause / PP (cause)	other conjunctions, colloquial 'cause/cuz/cos removed	17016	5.54125	1.5164	945273	5.94103	1.09674	-0.399784	-46.7524	0	1.52537e-248	-0.361617	30.2186	16.422
+because of	object of 'because of' (cause)	all other conjunctions (her baseline)	23713	5.2697	1.24011	35894	5.57489	1.15253	-0.30519	-30.6942	2.73236e-205	5.36004e-199	-0.256862	26.7195	20.4937
+because of	object of 'because of' (cause)	other conjunctions, colloquial 'cause/cuz/cos removed	23713	5.2697	1.24011	35834	5.57567	1.15171	-0.305967	-30.7736	2.4743e-206	5.65044e-200	-0.257613	26.7195	20.461
