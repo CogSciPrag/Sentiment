@@ -5,6 +5,7 @@ numpy>=1.26,<2
 pandas>=2.0
 scipy>=1.10
 matplotlib>=3.7
+statsmodels>=0.14 # analysis_sufficiency_groups.py, fig_pairwise_matrix.py and the follow-ups (mixed models, ANOVA, Holm)
 nltk>=3.8          # Reddit sentence splitting (as in Glass 2023)
 zstandard>=0.21    # step 1 only: reading the Reddit dump
 openpyxl>=3.1      # spot check spreadsheet only

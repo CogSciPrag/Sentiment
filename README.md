@@ -5,16 +5,39 @@ negative-sentiment effects.
 
 Code for a corpus study of the sentiment of the effects that causal expressions introduce.
 
-Glass (2023) found that the verb *cause* favours negative-sentiment complements (*cause problems*, *cause damage*).
-This study tests one implication across 78 causal expressions and 2 correlational ones: if *cause*'s negativity came
-from causal sufficiency, expressions of sufficiency (*ensure*, *guarantee*, *secure*, *make sure*) should favour
-negative effects too. They do not: in all four corpora they sit at or above the baseline of other verbs, while *cause*
-sits about one point below it.
+Glass (2023) found that the verb *cause* favours negative-sentiment complements (*cause problems*, *cause damage*),
+and explained this by combining a causal-sufficiency condition on *cause* with the Anna Karenina Principle. That
+explanation predicts that other expressions of sufficiency favour negative effects too. This study measures the
+sentiment of the effects of 101 expressions (99 causal expressions and 2 correlational ones as a non-causal
+comparison) in four corpora. The main comparison is between nine expressions that intuitively entail sufficiency
+(*compel*, *enough for*, *ensure*, *force*, *guarantee*, *make*, *oblige*, *produce*, *sufficient for*) and nine that do
+not (*allow*, *contribute to*, *enable*, *encourage*, *influence*, *let*, *make a difference to*, *necessary for*,
+*permit*). Their effects are equally positive on average (5.73 and 5.72 on the Hedonometer's 1–9 scale, each corpus
+weighted equally), while the effects of *cause* average 4.12, about 1.6 points below both groups.
 
-**Contents:** [What the code does](#what-the-code-does) · [Data](#data) · [Installation](#installation) ·
+**Contents:** [Analyses in the paper](#analyses-in-the-paper) · [What the code does](#what-the-code-does) · [Data](#data) · [Installation](#installation) ·
 [Running the analysis](#running-the-analysis) · [Scoring rules](#scoring-rules) ·
 [The Glass replication](#the-glass-replication) · [Repository layout](#repository-layout) ·
 [Outputs](#outputs) · [Reproducibility notes](#reproducibility-notes) · [References](#references) · [Licence](#licence)
+
+## Analyses in the paper
+
+| In the paper | Script |
+|---|---|
+| Figure 1; the group comparison in Section 3 (means, Welch's t-test, permutation test, mixed-effects model, corpus interaction, equivalence test) | [`figures/fig_violins_sufficiency_groups_bigY.py`](figures/fig_violins_sufficiency_groups_bigY.py) `raw nolabels`; [`figures/analysis_sufficiency_groups.py`](figures/analysis_sufficiency_groups.py) |
+| Figure 2 (*cause* by COCA genre) | [`followups/coca_genre/`](followups/coca_genre/) |
+| Table 1 (*cause*, *make*, *force*, *let*) | [`figures/analysis_sufficiency_groups.py`](figures/analysis_sufficiency_groups.py) (section 8b of its output) |
+| Figure 4 and the comparisons of *cause* scoring only nouns or only verbs | [`figures/fig_violins_sufficiency_groups_N_V_combined.py`](figures/fig_violins_sufficiency_groups_N_V_combined.py) `raw`; [`figures/analysis_cause_onlyN_onlyV.py`](figures/analysis_cause_onlyN_onlyV.py), [`figures/analysis_cause_onlyN_onlyV_per_corpus.py`](figures/analysis_cause_onlyN_onlyV_per_corpus.py) |
+| Figure 5 (all expressions) | [`figures/fig_effect_sentiment_portrait.py`](figures/fig_effect_sentiment_portrait.py) `raw` |
+| Figure 6 (pairwise differences) | [`figures/fig_pairwise_matrix.py`](figures/fig_pairwise_matrix.py) |
+| Figure 7 (neutral band removed; Warriner et al. norms) | [`figures/fig_violins_sufficiency_groups_bigY.py`](figures/fig_violins_sufficiency_groups_bigY.py) `band nolabels` and `war nolabels` |
+| Figure 8 (Hedonometer vs Warriner et al.) | [`figures/fig_hedonometer_vs_warriner_20.py`](figures/fig_hedonometer_vs_warriner_20.py) |
+| Section 3.1.3 and Figure 9 (Glass's own method on the 20 expressions) | [`followups/glass_method/`](followups/glass_method/) |
+| *because* with Glass's *because* method (footnote to Section 3.1.3) | [`followups/because_glass_method/`](followups/because_glass_method/) |
+| Tables 2 and 3 (frames and scoring rules) | [`docs/scoring_rules.md`](docs/scoring_rules.md) |
+
+The scripts in `figures/` read the results of steps 9 and 10 below (`data/results/`). The main results table,
+`pvalues_all.tsv`, is included in [`released/results/`](released/).
 
 ## What the code does
 
@@ -94,8 +117,9 @@ The full rules, with examples, are in [`docs/scoring_rules.md`](docs/scoring_rul
 
 - **Effect after the expression.** No complement: the object's head noun (*cause an accident* → *accident*).
   Object plus complement: the head noun **N** and the complement's verb or adjective **V** (*force the victims to
-  flee* → *victim* + *flee*; *made him happy* → *he* + *happy*). That-clauses: the clause's subject and its verb or
-  predicate (*ensure that everyone is safe* → *everyone* + *safe*).
+  flee* → *victim* + *flee*; *made the crowd happy* → *crowd* + *happy*; pronouns are not scored, so *made him happy* →
+  *happy*). That-clauses: the clause's subject and its verb or predicate (*ensure that the road is safe* → *road* +
+  *safe*).
 - **Effect before the expression** (*result from*, *stem from*, *because of*, *due to* …): its head noun, or the
   subject and verb of the clause (*the game was cancelled because of rain* → *game* + *cancel*).
 - **Correlation** (*associated with*, *correlated with*): both sides are scored.
@@ -109,10 +133,10 @@ The full rules, with examples, are in [`docs/scoring_rules.md`](docs/scoring_rul
   of *cause*.
 - **Robustness.** Four scoring variants: raw (main); neutral words (4–6) removed; adjectives and noun compounds
   averaged into the noun; the Warriner et al. (2013) valence norms instead of the Hedonometer.
-- **Rule switches.** Five refinements agreed in October 2026 are on by default: scoring the second noun of a double
-  object for every verb (*caused me concerns* → *concern*, also when spaCy misreads it as a bare verb); looking
-  through quantity words (*a lot of questions* → *question*); not scoring pronouns; and leaving colloquial *'cause* =
-  *because* out of *cause*. Each can be switched off, and `CAUSESENT_RULES=main` with
+- **Rule switches.** Five refinements agreed in October 2026 are on by default: (1) scoring the second noun of a
+  double object for every verb (*caused me concerns* → *concern*); (2) doing the same when spaCy misreads the second
+  noun as a bare verb (*causing people pain* → *pain*); (3) looking through quantity words (*a lot of questions* →
+  *question*); (4) not scoring pronouns; and (5) leaving colloquial *'cause* = *because* out of *cause*. Each can be switched off, and `CAUSESENT_RULES=main` with
   `CAUSESENT_LABMT=labMT2english.txt` reproduces the first results; see
   [`docs/scoring_rules.md`](docs/scoring_rules.md#8-rule-switches-october-2026).
 
@@ -128,7 +152,7 @@ direct-object mean 3.97 against her 3.96), then on the whole month (4.5 million 
 ```
 causesent/              the library
   config.py             paths and rule switches
-  targets.py            the 101 studied expressions, their kinds, word groups, and the Reddit pre-filter
+  targets.py            the studied expressions (the paper's 101, plus determine), their kinds, word groups, and the Reddit pre-filter
   senses.py             sense rules for so, since, as, for, therefore, thus, hence, consequently (2 Nov 2026)
   frames.py             finding the effect and tagging the frame (the rules)
   because_filter.py     telling colloquial 'cause = because from the verb
@@ -141,6 +165,8 @@ spot_check/             a manual check of 800 random scored COCA lines (10 per e
 docs/                   scoring rules, the corpus queries, the concordance file format
 lexicons/               (download) the Hedonometer and Warriner lexicons
 data/                   (created by the pipeline; not in the repository) raw samples, scored lines, results, figures
+followups/              analyses outside the main pipeline: COCA by genre, Glass's own methods (see their READMEs)
+released/               the main results table of the paper's run (pvalues_all.tsv.gz)
 run_pipeline.sh         the whole analysis in order
 ```
 
@@ -159,10 +185,9 @@ run_pipeline.sh         the whole analysis in order
 ## Reproducibility notes
 
 - spaCy's analyses depend on the model version: use exactly `en_core_web_sm` 3.6.0.
-- Re-running the COCA steps with this code gives results that are deterministic but not identical to the results
-  first reported for COCA (October 2026): scored-line counts within 2% and expression means within 0.08, because the
-  exact code version used then was not preserved. TODO: remove this note if the released results are re-run with
-  this code.
+- The paper's results come from one full run of this pipeline (3 November 2026; `released/results/pvalues_all.tsv.gz`).
+  The only later change to the pipeline adds the expression *determine* (causal sense) as a separate add-on; it stays
+  in the baselines, and with it added every result for the other 101 expressions is unchanged.
 
 ## References
 
