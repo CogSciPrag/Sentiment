@@ -1,0 +1,102 @@
+item	group	status	effect_side	frames_counted	excluded	note
+cause	1 Cause-type causatives	analysed	right (after the word)	see query_checklist.txt		
+make	1 Cause-type causatives	analysed	right (after the word)	see query_checklist.txt		
+force	1 Cause-type causatives	analysed	right (after the word)	see query_checklist.txt		
+compel	1 Cause-type causatives	analysed	right (after the word)	see query_checklist.txt		
+get	1 Cause-type causatives	analysed	right (after the word)	see query_checklist.txt		
+induce	1 Cause-type causatives	analysed	right (after the word)	see query_checklist.txt		
+render	1 Cause-type causatives	analysed	right (after the word)	see query_checklist.txt		
+bring about	1 Cause-type causatives	analysed	right (after the word)	see query_checklist.txt		
+give rise to	1 Cause-type causatives	analysed	right (after the word)	see query_checklist.txt		
+trigger	1 Cause-type causatives	analysed	right (after the word)	see query_checklist.txt		
+spark	1 Cause-type causatives	analysed	right (after the word)	see query_checklist.txt		
+provoke	1 Cause-type causatives	analysed	right (after the word)	see query_checklist.txt		
+prompt	1 Cause-type causatives	analysed	right (after the word)	see query_checklist.txt		
+lead to	2 Leads-to / results-in	analysed	right (after the word)	see query_checklist.txt		
+result in	2 Leads-to / results-in	analysed	right (after the word)	see query_checklist.txt		
+contribute to	2 Leads-to / results-in	analysed	right (after the word)	see query_checklist.txt		
+produce	2 Leads-to / results-in	analysed	right (after the word)	see query_checklist.txt		
+generate	2 Leads-to / results-in	analysed	right (after the word)	see query_checklist.txt		
+create	2 Leads-to / results-in	analysed	right (after the word)	see query_checklist.txt		
+yield	2 Leads-to / results-in	analysed	right (after the word)	see query_checklist.txt		
+ensure	3 Ensuring (sufficiency for an outcome)	analysed	right (after the word)	see query_checklist.txt		
+guarantee	3 Ensuring (sufficiency for an outcome)	analysed	right (after the word)	see query_checklist.txt		
+secure	3 Ensuring (sufficiency for an outcome)	analysed	right (after the word)	see query_checklist.txt		
+make sure	3 Ensuring (sufficiency for an outcome)	analysed	right (after the word)	see query_checklist.txt		
+sufficient for	4 Sufficiency adjectives	analysed	right (after the word)	see query_checklist.txt		
+enough for	4 Sufficiency adjectives	analysed	right (after the word)	see query_checklist.txt		
+require	5 Necessity / requirement	analysed	right (after the word)	see query_checklist.txt		
+necessitate	5 Necessity / requirement	analysed	right (after the word)	see query_checklist.txt		
+demand	5 Necessity / requirement	analysed	right (after the word)	see query_checklist.txt		
+necessary for	5 Necessity / requirement	analysed	right (after the word)	see query_checklist.txt		
+required for	5 Necessity / requirement	analysed	right (after the word)	see query_checklist.txt		
+depend on	5 Necessity / requirement	analysed	left (before the word)	see query_checklist.txt		
+enable	6 Enabling / permitting / helping	analysed	right (after the word)	see query_checklist.txt		
+allow	6 Enabling / permitting / helping	analysed	right (after the word)	see query_checklist.txt		
+permit	6 Enabling / permitting / helping	analysed	right (after the word)	see query_checklist.txt		
+let	6 Enabling / permitting / helping	analysed	right (after the word)	see query_checklist.txt		
+help	6 Enabling / permitting / helping	analysed	right (after the word)	see query_checklist.txt		
+assist	6 Enabling / permitting / helping	analysed	right (after the word)	see query_checklist.txt		
+facilitate	6 Enabling / permitting / helping	analysed	right (after the word)	see query_checklist.txt		
+foster	6 Enabling / permitting / helping	analysed	right (after the word)	see query_checklist.txt		
+promote	6 Enabling / permitting / helping	analysed	right (after the word)	see query_checklist.txt		
+make a difference to	6 Enabling / permitting / helping	analysed	right (after the word)	see query_checklist.txt		
+encourage	7 Persuasion / motivation	analysed	right (after the word)	see query_checklist.txt		
+convince	7 Persuasion / motivation	analysed	right (after the word)	see query_checklist.txt		
+inspire	7 Persuasion / motivation	analysed	right (after the word)	see query_checklist.txt		
+motivate	7 Persuasion / motivation	analysed	right (after the word)	see query_checklist.txt		
+persuade	7 Persuasion / motivation	analysed	right (after the word)	see query_checklist.txt		
+oblige	7 Persuasion / motivation	analysed	right (after the word)	see query_checklist.txt		
+stimulate	7 Persuasion / motivation	analysed	right (after the word)	see query_checklist.txt		
+tempt	7 Persuasion / motivation	analysed	right (after the word)	see query_checklist.txt		
+intend	7 Persuasion / motivation	analysed	right (after the word)	see query_checklist.txt		
+prevent	8 Prevention †	analysed	right (after the word)	see query_checklist.txt		† complement = what does NOT happen
+stop	8 Prevention †	analysed	right (after the word)	see query_checklist.txt		† complement = what does NOT happen
+block	8 Prevention †	analysed	right (after the word)	see query_checklist.txt		† complement = what does NOT happen
+hinder	8 Prevention †	analysed	right (after the word)	see query_checklist.txt		† complement = what does NOT happen
+inhibit	8 Prevention †	analysed	right (after the word)	see query_checklist.txt		† complement = what does NOT happen
+discourage	8 Prevention †	analysed	right (after the word)	see query_checklist.txt		† complement = what does NOT happen
+save	8 Prevention †	analysed	right (after the word)	see query_checklist.txt		† complement = what does NOT happen
+protect	8 Prevention †	analysed	right (after the word)	see query_checklist.txt		† complement = what does NOT happen
+restrain	8 Prevention †	analysed	right (after the word)	see query_checklist.txt		† complement = what does NOT happen
+deter	8 Prevention †	analysed	right (after the word)	see query_checklist.txt		† complement = what does NOT happen
+result from	9 Effect on the left / connectives ←	analysed	left (before the word)	see query_checklist.txt		
+stem from	9 Effect on the left / connectives ←	analysed	left (before the word)	see query_checklist.txt		
+arise from	9 Effect on the left / connectives ←	analysed	left (before the word)	see query_checklist.txt		
+because of	9 Effect on the left / connectives ←	analysed	left (before the word)	see query_checklist.txt		
+due to	9 Effect on the left / connectives ←	analysed	left (before the word)	see query_checklist.txt		
+thanks to	9 Effect on the left / connectives ←	analysed	left (before the word)	see query_checklist.txt		
+owing to	9 Effect on the left / connectives ←	analysed	left (before the word)	see query_checklist.txt		
+as a result (of)	9 Effect on the left / connectives ←	analysed	left (before the word)	see query_checklist.txt		unified 1 Nov 2026: 'as a result of N' and 'as a result, CLAUSE' are one item; effect = the clause it attaches to
+because (clause)	9 Effect on the left / connectives ←	analysed	left (before the word)	see query_checklist.txt		
+blame	10 Attribution / influence	analysed	right (after the word)	see query_checklist.txt		
+credit	10 Attribution / influence	analysed	right (after the word)	see query_checklist.txt		
+account for	10 Attribution / influence	analysed	right (after the word)	see query_checklist.txt		
+affect	10 Attribution / influence	analysed	right (after the word)	see query_checklist.txt		
+influence	10 Attribution / influence	analysed	right (after the word)	see query_checklist.txt		
+manage to	11 Implicatives	analysed	right (after the word)	see query_checklist.txt		
+fail to	11 Implicatives	analysed	right (after the word)	see query_checklist.txt		† complement = what does NOT happen
+succeed in	11 Implicatives	analysed	right (after the word)	see query_checklist.txt		
+associated with	12 Correlation (non-causal comparison) ≈	analysed	both sides (X and Y)	X is associated/correlated with Y; X correlates with Y; N associated/correlated with Y; with Y only	negated; active 'associate X with Y'; social 'associate with N'; no with-phrase	
+correlated with	12 Correlation (non-causal comparison) ≈	analysed	both sides (X and Y)	X is associated/correlated with Y; X correlates with Y; N associated/correlated with Y; with Y only	negated; active 'associate X with Y'; social 'associate with N'; no with-phrase	
+so	13 Result connectives (new)	planned (not yet analysed)	right: the clause after	'X, so Y': so joins two finite clauses in the same sentence; also purpose 'so that Y' (unified 1 Nov 2026)	degree so (so good, so much); I think so; and so on; sentence-initial discourse So	unified 1 Nov 2026 with 'so that' (purpose); senses to be filtered (intensifier, discourse 'So,', 'I think so')
+therefore	13 Result connectives (new)	planned (not yet analysed)	right: its clause	adverb on a finite clause after an earlier clause or sentence ('X. Therefore Y', 'X and therefore Y')		effect clause scored like 'because (clause)': subject N + main verb/predicate V
+thus	13 Result connectives (new)	planned (not yet analysed)	right: its clause	as therefore; also 'thus V-ing' ('thus causing delays') -> the participle clause	manner 'thus' (= in this way: 'do it thus')	effect clause scored like 'because (clause)': subject N + main verb/predicate V
+hence	13 Result connectives (new)	planned (not yet analysed)	right: its clause or noun	as therefore; also 'hence N' ('hence the name') -> head noun	temporal 'hence' (two years hence)	effect clause scored like 'because (clause)': subject N + main verb/predicate V
+consequently	13 Result connectives (new)	planned (not yet analysed)	right: its clause	as therefore		effect clause scored like 'because (clause)': subject N + main verb/predicate V
+as a consequence (of)	13 Result connectives (new)	planned (not yet analysed)	right: its clause	as 'as a result'	'as a consequence of'	unified 1 Nov 2026: 'as a consequence of N' and 'as a consequence, CLAUSE'; effect = the clause it attaches to
+since	14 Reason connectives (new)	planned (not yet analysed)	left: the main clause	causal subordinate clause ('Y since X', 'Since X, Y')	temporal since: + NP or time ('since 2010', 'since then', 'ever since'); main clause in the perfect ('has been ... since')	effect clause scored like 'because (clause)': subject N + main verb/predicate V
+as	14 Reason connectives (new)	planned (not yet analysed)	left: the main clause	causal clause marker ('As X, Y'; 'Y, as X') with a stative or modal verb in the as-clause	as...as; as + NP (role); as if/though/soon/long/well/far; such as; just as; temporal/progressive as-clauses	causal sense only, by the sense rules (sense_check_20261101/code/senses.py)
+for	14 Reason connectives (new)	planned (not yet analysed)	left: the main clause	conjunction: 'Y, for X' (comma + for + finite clause)	preposition for (all other uses)	clause-linking conjunction only ('..., for he was tired'), by the sense rules
+given that	14 Reason connectives (new)	planned (not yet analysed)	left: the main clause	'Given that X, Y'; also 'given N' ('given the cost, Y')	given as a verb ('was given a prize')	effect clause scored like 'because (clause)': subject N + main verb/predicate V
+on account of	14 Reason connectives (new)	planned (not yet analysed)	left: the main clause	'Y on account of N'		effect clause scored like 'because (clause)': subject N + main verb/predicate V
+explain	15 Explanation (new)	planned (not yet analysed)	right: the object or clause	'X explains Y' with a non-person subject; 'which explains why Y' -> Y	communicative explain (person subject, 'explain to', 'explain how')	all uses, no sense filter (1 Nov 2026)
+reason	15 Explanation (new)	planned (not yet analysed)	Y: the explained clause or noun	'the reason (why/that) Y (is X)' -> Y; 'the reason for N' -> N	'for some/no reason' (no effect named); reason as faculty or verb	unified 1 Nov 2026: 'the reason (why/that) X', 'the reason for X' are one item; a 'why' inside it counts for 'reason' only
+why	15 Explanation (new)	planned (not yet analysed)	right: the clause after	'that's / this is / which is / that is why Y' -> Y	questions and embedded questions ('I wonder why')	questions included (1 Nov 2026); 'the reason why' lines count for 'reason'
+the cause of	15 Explanation (new)	planned (not yet analysed)	right: the noun after	'(the / a / main) cause of N' -> head noun	the verb cause (separate item)	
+in order to	16 Purpose (new)	planned (not yet analysed)	right: the to-clause	'in order to V (N)', 'in order that X', 'so as to V': V = the verb, N = its object if any	to-clause with avoid/prevent/stop flagged like † prevention	effect clause scored like 'because (clause)': subject N + main verb/predicate V
+in light of	14 Reason connectives (new)	planned (not yet analysed)	left (before the word)			
+the effect of X on Y	15 Explanation (new)	planned (not yet analysed)	the noun phrase (Y)			no adjective on 'effect' scored (1 Nov 2026)
+result of	9 Effect on the left / connectives ←	planned (not yet analysed)	left (subject of 'X is the result of Y')			unified 1 Nov 2026: 'the result of' and 'a result of'; lines of 'as a result of' count for 'as a result (of)' only
+consequence of	9 Effect on the left / connectives ←	planned (not yet analysed)	left (subject)			the/a consequence of (unified, confirmed 1 Nov 2026); lines of 'as a consequence of' count for 'as a consequence (of)' only
+responsible for	10 Attribution / influence	planned (not yet analysed)	right (the object of 'for')			all uses kept, no causal/duty filter (1 Nov 2026)
